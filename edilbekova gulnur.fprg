@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="10-misal"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:02:07 "/>
+        <attribute name="created" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAyOjUzOjQxICI7MjQxNw=="/>
+        <attribute name="edited" value="dXNlcjtESUdJVEFMX1VaOzIwMjYtMTEtMjY7IjAzOjM5OjExICI7MjsyNTI4"/>
+        <attribute name="edited" value="OEp1cDE7RElHSVRBTF9VWjsyMDI2LTEyLTE5OyIwMzowMjowNyAiOzE7MjQ4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, awa" type="String" array="False" size=""/>
+            <declare name="soraw" type="String" array="False" size=""/>
+            <assign variable="soraw" expression="&quot;awa&quot;"/>
+            <assign variable="a" expression="&quot;gulnur&quot;"/>
+            <assign variable="b" expression="&quot;2012&quot;"/>
+            <while expression="soraw=&quot;awa&quot;">
+                <output expression="&quot;login kiritin&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;parol kiritin&quot;" newline="True"/>
+                <input variable="b"/>
+                <if expression="a=&quot;gulnur&quot;and b=&quot;2012&quot;">
+                    <then>
+                        <output expression="&quot;Saytqa xosh kelipsiz&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;login yaki parolde qate bar&quot;" newline="True"/>
+                    </else>
+                </if>
+                <output expression="&quot;Qayta kiritesizbe&quot;" newline="True"/>
+                <input variable="soraw"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
